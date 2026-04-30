@@ -31,7 +31,7 @@ if 'show_recuperacion' not in st.session_state:
 
 # ==================== LOGIN ====================
 if not st.session_state.logged_in:
-    st.title("🔐 Sistema de Gestión de Oficios")
+    st.title("🔐 Sano 2.0")
     
     tab1, tab2 = st.tabs(["Iniciar Sesión", "Recuperar Contraseña"])
     
